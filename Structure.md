@@ -1,0 +1,1 @@
+The kernel is currently structured as what you would say 'monolithic kernel'. In theory, this should offer better performance even though its not as modular as microkernels would be. Most of the tutorials on building operating system also seem to be about monolithic kernels, as Linux is currently so dominant.
